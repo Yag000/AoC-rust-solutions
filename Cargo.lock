@@ -100,9 +100,9 @@ dependencies = [
 
 [[package]]
 name = "aoc-star"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7c2198c7f1eb8cc5363e59eb1ee9bd9d31bc044f449811f6e1ec33574eb79b2e"
+checksum = "3f3398f2389b6e7c03cc54337d37164f1ff5733b06b28c9e0f700b5c847a5152"
 dependencies = [
  "aoc-client",
  "aoc-star-derive",
@@ -184,9 +184,9 @@ checksum = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
 
 [[package]]
 name = "chrono"
-version = "0.4.42"
+version = "0.4.43"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "145052bdd345b87320e369255277e3fb5152762ad123a901ef5c262dd38fe8d2"
+checksum = "fac4744fb15ae8337dc853fee7fb3f4e48c0fbaa23d0afe49c447b4fab126118"
 dependencies = [
  "iana-time-zone",
  "js-sys",
