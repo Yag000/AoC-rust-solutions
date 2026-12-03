@@ -1,6 +1,6 @@
 use aoc_star::star;
 
-#[star(day = 2, part = 1)]
+#[star(day = 2, part = 1, year = 2025)]
 fn solve_part1(input: String) -> String {
     input
         .trim()
@@ -14,7 +14,7 @@ fn solve_part1(input: String) -> String {
         .to_string()
 }
 
-#[star(day = 2, part = 2)]
+#[star(day = 2, part = 2, year = 2025)]
 fn solve_part2(input: String) -> String {
     input
         .trim()

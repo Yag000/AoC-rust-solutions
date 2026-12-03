@@ -16,7 +16,7 @@ fn max_joltage(adapters: &Vec<u32>) -> u32 {
     (format!("{}{}", max, max_after_max)).parse().unwrap()
 }
 
-#[star(day = 3, part = 1)]
+#[star(day = 3, part = 1, year = 2025)]
 fn part1(input: String) -> String {
     input
         .lines()
@@ -49,7 +49,7 @@ fn max_joltage2(adapters: &Vec<u64>) -> u64 {
     result_string.parse().unwrap()
 }
 
-#[star(day = 3, part = 2)]
+#[star(day = 3, part = 2, year = 2025)]
 fn part2(input: String) -> String {
     input
         .lines()

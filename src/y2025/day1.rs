@@ -45,7 +45,7 @@ impl Counter {
     }
 }
 
-#[star(day = 1, part = 1)]
+#[star(day = 1, part = 1, year = 2025)]
 fn solve_part1(input: String) -> String {
     let mut counter = Counter(50);
     let mut value = 0;
@@ -60,7 +60,7 @@ fn solve_part1(input: String) -> String {
     value.to_string()
 }
 
-#[star(day = 1, part = 2)]
+#[star(day = 1, part = 2, year = 2025)]
 fn solve_part2(input: String) -> String {
     let mut counter = Counter(50);
     let mut value = 0;
